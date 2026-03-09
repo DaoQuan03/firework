@@ -1,4 +1,4 @@
-# 🎆 Firework - Interactive Fireworks Effects Web Application
+#  Firework - Interactive Fireworks Effects Web Application
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Language](https://img.shields.io/badge/Language-JavaScript-yellow.svg)](https://github.com/DaoQuan03/firework)
@@ -6,7 +6,7 @@
 
 > A modern interactive web application that allows users to create stunning fireworks effects across the entire screen. This project combines JavaScript, HTML5 Canvas, and CSS to deliver an impressive visual experience.
 
-## ✨ Key Features
+##  Key Features
 
 - **Dynamic Fireworks Effects**: Create beautiful fireworks with smooth particle effects that naturally fall with gravity
 - **Mouse Interaction**: Click anywhere on the screen to generate fireworks at that location
@@ -16,7 +16,7 @@
 - **Diverse Color Palette**: Fireworks effects with rich and randomized colors
 - **High Performance**: Optimized Canvas rendering for smooth motion
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### System Requirements
 - Modern web browser (Chrome, Firefox, Safari, Edge)
@@ -43,7 +43,7 @@
      ```
    - Open your browser and navigate to: `http://localhost:8000`
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 firework/
@@ -98,7 +98,7 @@ firework/
 | HTML | 9.2% | Page structure and layout |
 | CSS | 6.8% | Styling and responsive design |
 
-## 🎨 Customization
+##  Customization
 
 ### Change Colors
 Open `scripts.js` and find the `getRandomColor()` function to customize the color palette:
@@ -114,7 +114,7 @@ const colors = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#FFA07A'];
 ### Change Background Music
 Replace the `Music.mp3` file with another audio file of the same name
 
-## 📊 Performance
+##  Performance
 
 - **FPS**: Optimized for 60 FPS on most devices
 - **Memory**: Efficient particle management with automatic cleanup
@@ -127,7 +127,7 @@ If you've enabled GitHub Pages, the application can be accessed at:
 https://DaoQuan03.github.io/firework/
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 We welcome contributions! If you'd like to improve the project:
 
@@ -137,7 +137,7 @@ We welcome contributions! If you'd like to improve the project:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 Planned Improvements
+##  Planned Improvements
 
 - [ ] Touch support for mobile devices
 - [ ] Advanced filters and effects
@@ -147,23 +147,23 @@ We welcome contributions! If you'd like to improve the project:
 - [ ] Video export functionality
 - [ ] Mobile device optimization
 
-## 📄 License
+##  License
 
 This project is licensed under the [MIT License](LICENSE) - see the LICENSE file for details.
 
-## 👤 Author Information
+##  Author Information
 
 - **GitHub**: [@DaoQuan03](https://github.com/DaoQuan03)
 - **Repository**: [firework](https://github.com/DaoQuan03/firework)
 
-## 💬 Support
+##  Support
 
 If you encounter issues or have questions:
 - Open a [GitHub Issue](https://github.com/DaoQuan03/firework/issues)
 - Check existing issues for solutions
 - Provide detailed error information and your environment details
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Thank you to everyone who uses and supports this project
 - Inspiration from other interactive visualization projects
