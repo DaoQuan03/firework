@@ -78,7 +78,7 @@ firework/
 #### **Music.mp3** (3.7 MB)
 - Audio file to enhance user experience
 
-## 🎮 How to Use
+##  How to Use
 
 ### Basic Interaction
 - **Mouse Click**: Click anywhere on the screen to create fireworks at that position
@@ -90,7 +90,7 @@ firework/
 - **M**: Toggle background music on/off
 - **P**: Pause/Resume effects
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Percentage | Description |
 |-----------|-----------|-------------|
@@ -120,7 +120,7 @@ Replace the `Music.mp3` file with another audio file of the same name
 - **Memory**: Efficient particle management with automatic cleanup
 - **CPU**: Uses requestAnimationFrame for performance optimization
 
-## 🌐 Live Demo
+##  Live Demo
 
 If you've enabled GitHub Pages, the application can be accessed at:
 ```
@@ -173,5 +173,4 @@ If you encounter issues or have questions:
 **Version**: 1.0.0  
 **Last Updated**: 2026-03-09  
 **Status**: Actively Developed
-
-⭐ If you like this project, please give it a star!
+ If you like this project, please give it a star!
